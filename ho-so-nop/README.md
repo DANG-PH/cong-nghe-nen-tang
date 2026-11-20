@@ -2,7 +2,7 @@
 
 Học phần Nhập môn Công nghệ nền tảng (RIPT1304). Hệ thống minh hoạ: Hanni, web học tiếng Trung.
 
-Lớp: **RIPT1304-20261-01** · Nhóm: ............ · Mã đề tài: 06 · Ngày nộp: 23/11/2026
+Lớp: **RIPT1304-20261-01** · Nhóm: **02** · Mã đề tài: 06 · Ngày nộp: 23/11/2026
 
 | Vị trí trong phiếu đề | Họ tên | Mã sinh viên | Phần việc chính |
 | --- | --- | --- | --- |
