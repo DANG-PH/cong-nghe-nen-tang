@@ -14,6 +14,8 @@ Hệ thống minh hoạ là Hanni (web học tiếng Trung); thứ được ch�
    [`ho-so-nop/bao-cao/Bao-cao-nhom.pdf`](ho-so-nop/bao-cao/Bao-cao-nhom.pdf).
 3. **Tự chạy lại phần của bạn** theo mục "Chạy lại" trong tài liệu học.
 4. **Tập trình bày 3 phút và ôn vấn đáp** bằng 2 phần cuối tài liệu học.
+5. **Tổng duyệt cả nhóm** theo [`tai-lieu-hoc/0-Kich-ban-bao-ve.pdf`](tai-lieu-hoc/0-Kich-ban-bao-ve.pdf): chuẩn bị máy, mở đầu, lượt từng người
+   (nói gì, thao tác từng bước, câu chuyển lượt), kết, ai trả lời câu nào, xử lý khi lab hỏng.
 
 ## Bạn là ai, đọc gì
 
@@ -32,7 +34,7 @@ liệu học của bạn, hoặc bảng chung [infra/README.md, mục "Sửa nha
 ```
 ├── README.md                        ← tệp này
 ├── Hanni-RIPT1304-Phan-cong.xlsx    ← sheet phân công, 2 tab: Tổng quan, Công việc (nội bộ, không nộp)
-├── tai-lieu-hoc/                    ← 4 tài liệu học, mỗi người 1 bản (nội bộ, không nộp)
+├── tai-lieu-hoc/                    ← kịch bản bảo vệ chung + 4 tài liệu học, mỗi người 1 bản (nội bộ, không nộp)
 └── ho-so-nop/                       ← ĐÚNG những gì nộp cho thầy (mục "Hồ sơ nộp chung" của phiếu đề)
     ├── README.md                    ← phiên bản, cách dựng lại hệ thống, cách chạy kiểm thử
     ├── bao-cao/                     ← báo cáo nhóm (.docx, .pdf) và 4 báo cáo cá nhân theo mẫu của thầy
